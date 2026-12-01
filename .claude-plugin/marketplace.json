@@ -1,0 +1,23 @@
+{
+  "name": "marketing-psychology-skill",
+  "owner": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "metadata": {
+    "description": "Point 60 principles of buyer psychology (loss aversion, anchoring your price, social proof, risk reversal and more) at your offer or landing page: what it already uses, what is missing, and the exact rewrite for each line, most important first. Free, no API keys."
+  },
+  "plugins": [
+    {
+      "name": "marketing-psychology",
+      "description": "Point 60 principles of buyer psychology (loss aversion, anchoring your price, social proof, risk reversal and more) at your offer or landing page: what it already uses, what is missing, and the exact rewrite for each line, most important first. Free, no API keys.",
+      "author": {
+        "name": "psabbagh",
+        "url": "https://github.com/psabbagh"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/psabbagh/marketing-psychology-skill"
+    }
+  ]
+}

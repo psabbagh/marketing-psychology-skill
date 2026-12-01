@@ -1,0 +1,20 @@
+{
+  "name": "marketing-psychology-skill",
+  "interface": {
+    "displayName": "Marketing Psychology"
+  },
+  "plugins": [
+    {
+      "name": "marketing-psychology",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

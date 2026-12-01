@@ -1,0 +1,38 @@
+{
+  "name": "marketing-psychology",
+  "version": "1.0.0",
+  "description": "Point 60 principles of buyer psychology (loss aversion, anchoring your price, social proof, risk reversal and more) at your offer or landing page: what it already uses, what is missing, and the exact rewrite for each line, most important first. Free, no API keys.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/marketing-psychology-skill",
+  "repository": "https://github.com/psabbagh/marketing-psychology-skill",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "copywriting",
+    "landing-page",
+    "pricing",
+    "conversion",
+    "psychology"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Marketing Psychology",
+    "shortDescription": "Mark up an offer or landing page with 60 buyer-psychology rules",
+    "longDescription": "Give it a link to your landing page or paste your offer. It reads the page against 60 principles of buyer psychology, marks which ones it already uses, and writes the exact new line for each change that would help, most important first. A check makes sure every quote is really on your page. Free, no API keys.",
+    "developerName": "psabbagh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/psabbagh/marketing-psychology-skill",
+    "defaultPrompt": [
+      "Review my landing page and give me the rewrites, most important first: <link>",
+      "Here is my offer, make it more persuasive without inventing anything: <paste>"
+    ]
+  }
+}
